@@ -9,3 +9,4 @@
 
 ## Skills
 Excel, SQL, Power BI, Python
+google colab link- https://colab.research.google.com/drive/13uEjFUdSeEMZky7r-Nn3cTXaGUXxBMSI?usp=sharing
